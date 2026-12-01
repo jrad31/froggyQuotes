@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">FroggyQuotes</string>
+    <string name="tagline">Your quotes, written in ink</string>
+    <string name="label_lang">Language of the quote</string>
+    <string name="lang_ar" translatable="false">العربية</string>
+    <string name="lang_fr" translatable="false">Français</string>
+    <string name="lang_en" translatable="false">English</string>
+    <string name="label_text">Your quote</string>
+    <string name="hint_text">Each line you type is one line in the video</string>
+    <string name="label_author">Author (optional)</string>
+    <string name="label_mood">The frog\'s mood</string>
+    <string name="label_voice">Read it aloud</string>
+    <string name="voice_hint">Uses your phone\'s own voices; the music starts after the text</string>
+    <string name="btn_create">Make my video</string>
+    <string name="err_empty">Write a quote first</string>
+
+    <string name="render_title">Painting your video…</string>
+    <string name="render_keep_open">Keep the app open: this takes a minute or two.</string>
+    <string name="status_layout">Laying out the text…</string>
+    <string name="status_voice">Recording the voice…</string>
+    <string name="status_audio">Mixing the music…</string>
+    <string name="status_video">Painting frame by frame…</string>
+    <string name="status_saving">Saving the video…</string>
+    <string name="voice_missing">This phone has no voice installed for this language. The video will be made with music instead.</string>
+    <string name="err_render">The video could not be made.</string>
+    <string name="ok">OK</string>
+
+    <string name="result_title">Your video is ready</string>
+    <string name="share_to">Share to</string>
+    <string name="btn_tiktok" translatable="false">TikTok</string>
+    <string name="btn_youtube" translatable="false">YouTube</string>
+    <string name="btn_instagram" translatable="false">Instagram</string>
+    <string name="btn_facebook" translatable="false">Facebook</string>
+    <string name="btn_more">More…</string>
+    <string name="btn_save">Save to gallery</string>
+    <string name="btn_again">Make another</string>
+    <string name="saved_ok">Saved in Movies/FroggyQuotes</string>
+    <string name="not_installed">%1$s is not installed on this phone</string>
+    <string name="share_chooser">Share your video</string>
+
+    <string name="mood_happy">Happy</string>
+    <string name="mood_peaceful">Peaceful</string>
+    <string name="mood_lonely">Lonely</string>
+    <string name="mood_sad">Sad</string>
+    <string name="mood_celebrating">Celebrating</string>
+    <string name="mood_thinking">Thinking</string>
+    <string name="mood_surprised">Surprised</string>
+    <string name="mood_sleepy">Sleepy</string>
+    <string name="mood_lovely">In love</string>
+    <string name="mood_friends">With a friend</string>
+    <string name="mood_facepalm">Facepalm</string>
+    <string name="mood_shocked">Shocked</string>
+    <string name="mood_headwall">Head vs wall</string>
+    <string name="mood_laugh">Laughing</string>
+    <string name="mood_laughvs">Laughing at him</string>
+    <string name="mood_wink">Wink</string>
+    <string name="mood_smoke">The pipe</string>
+    <string name="mood_dance">Dancing</string>
+</resources>

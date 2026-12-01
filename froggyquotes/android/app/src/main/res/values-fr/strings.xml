@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">Vos citations, écrites à l\'encre</string>
+    <string name="label_lang">Langue de la citation</string>
+    <string name="label_text">Votre citation</string>
+    <string name="hint_text">Chaque ligne tapée devient une ligne de la vidéo</string>
+    <string name="label_author">Auteur (facultatif)</string>
+    <string name="label_mood">L\'humeur de la grenouille</string>
+    <string name="label_voice">La lire à voix haute</string>
+    <string name="voice_hint">Utilise les voix de votre téléphone ; la musique commence après le texte</string>
+    <string name="btn_create">Créer ma vidéo</string>
+    <string name="err_empty">Écrivez d\'abord une citation</string>
+
+    <string name="render_title">Votre vidéo se peint…</string>
+    <string name="render_keep_open">Gardez l\'application ouverte : cela prend une minute ou deux.</string>
+    <string name="status_layout">Mise en page du texte…</string>
+    <string name="status_voice">Enregistrement de la voix…</string>
+    <string name="status_audio">Mixage de la musique…</string>
+    <string name="status_video">Peinture image par image…</string>
+    <string name="status_saving">Enregistrement de la vidéo…</string>
+    <string name="voice_missing">Ce téléphone n\'a pas de voix installée pour cette langue. La vidéo sera faite avec de la musique.</string>
+    <string name="err_render">La vidéo n\'a pas pu être créée.</string>
+    <string name="ok">OK</string>
+
+    <string name="result_title">Votre vidéo est prête</string>
+    <string name="share_to">Partager sur</string>
+    <string name="btn_more">Plus…</string>
+    <string name="btn_save">Enregistrer dans la galerie</string>
+    <string name="btn_again">En créer une autre</string>
+    <string name="saved_ok">Enregistrée dans Movies/FroggyQuotes</string>
+    <string name="not_installed">%1$s n\'est pas installé sur ce téléphone</string>
+    <string name="share_chooser">Partager votre vidéo</string>
+
+    <string name="mood_happy">Heureux</string>
+    <string name="mood_peaceful">Serein</string>
+    <string name="mood_lonely">Seul</string>
+    <string name="mood_sad">Triste</string>
+    <string name="mood_celebrating">La fête</string>
+    <string name="mood_thinking">Pensif</string>
+    <string name="mood_surprised">Surpris</string>
+    <string name="mood_sleepy">Somnolent</string>
+    <string name="mood_lovely">Amoureux</string>
+    <string name="mood_friends">Entre amis</string>
+    <string name="mood_facepalm">Facepalm</string>
+    <string name="mood_shocked">Choqué</string>
+    <string name="mood_headwall">Tête contre le mur</string>
+    <string name="mood_laugh">Fou rire</string>
+    <string name="mood_laughvs">Il se moque</string>
+    <string name="mood_wink">Clin d\'œil</string>
+    <string name="mood_smoke">La pipe</string>
+    <string name="mood_dance">Il danse</string>
+</resources>

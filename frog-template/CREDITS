@@ -1,0 +1,7 @@
+Frog template — third-party assets
+- Font: Amiri Bold, by Khaled Hosny (Google Fonts), SIL Open Font License 1.1 — fonts/OFL.txt
+- Samples (CC0 1.0): erhu, đàn tranh, flute (xiao), cellos, glockenspiel, woodblock, frame drum, gong, bass drum, timpani, cymbals — VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios); Karoryfer Samples / sfzinstruments
+- Guqin, pipa, music box: synthesised with core/audio/pluck.py (physical modelling, no samples)
+- Pen on paper, rain, wind, firecrackers, drips, air: procedural (numpy), music/score.py
+- Ink-wash brush engine and rice-paper compositor (ink.js, comp.js): from the Lemo-Opuscar library's Chinese Ink Wash style
+- The frog is the series' original ink design; it does not reproduce any existing character.

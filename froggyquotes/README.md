@@ -1,0 +1,86 @@
+# FroggyQuotes (Android)
+
+The frog template as a phone app. Type a quote (Arabic, French or English), pick the frog's mood, optionally have it read aloud, and the app paints the video **on the phone, offline**: the ink hand writes your text, it lifts to the top, the frog's mood scene plays with its music. Then share it to TikTok, YouTube, Instagram or Facebook, or save it to the gallery.
+
+## Install it on a phone
+
+The installable file is `android/app/build/outputs/apk/debug/app-debug.apk` after a build (see "Build it yourself" below; on the author's PC a copy sits at `froggyquotes/FroggyQuotes-debug.apk`). APKs are build outputs and are not committed to the repository.
+
+1. Copy it to the phone (USB, Drive, WhatsApp to yourself…) and open it.
+2. Android asks to allow installing apps from that source: allow it once.
+3. Or, with the phone plugged in and USB debugging on:
+
+```powershell
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" install -r android\app\build\outputs\apk\debug\app-debug.apk
+```
+
+Needs Android 10 or newer with an up-to-date "Android System WebView" / Chrome (it encodes the video with the WebView's built-in encoder).
+
+## How a video is made (all on the phone)
+
+1. **Layout** (only with voice): the engine lays out the lines exactly as they will be written.
+2. **Voice** (optional): the phone's own text-to-speech reads each line into a file. If the phone has no voice for that language, the app says so and makes the video with music instead. More voices: Android Settings → Text-to-speech → install voice data.
+3. **Picture**: the ink engine (the same `main.js`, `ink.js`, `comp.js` as `frog-template`) runs in a WebView. You watch the frog being painted while each frame is encoded to H.264 (1080×1920, 24 fps; 720×1280 on phones that can't encode 1080p).
+4. **Sound**: the music is pre-composed per mood by the template's score (`assets/web/audio/`): the writing-time bed (bright, calm or minor, by mood), the lift, the pen scratch, and each mood's scene music. The page mixes them to the film's timeline; with a voice, there's no music under the text and the scene keeps its music (as in the template).
+5. **Final MP4**: Android encodes the sound to AAC and muxes it with the picture: an ordinary MP4 every platform accepts.
+
+A video takes roughly one to four minutes depending on the phone; keep the app open meanwhile.
+
+## Sharing
+
+On the result screen:
+
+| Button | Opens |
+|---|---|
+| TikTok | TikTok's upload screen with the video (international or regional app, whichever is installed) |
+| YouTube | YouTube's upload screen (vertical and under a minute: a Short) |
+| Instagram | Instagram's share choice (Reels, Stories, Feed) |
+| Facebook | Facebook's post/Reel screen |
+| More… | Android's share sheet (WhatsApp, Telegram, Drive…) |
+| Save to gallery | `Movies/FroggyQuotes` |
+
+The user finishes the post (caption, hashtags) in that app. If the app isn't installed, the share sheet opens instead. Posting directly from FroggyQuotes would need developer apps registered with TikTok, Google and Meta.
+
+## Build it yourself (PC)
+
+```powershell
+cd android
+```
+
+```powershell
+.\gradlew.bat assembleDebug
+```
+
+Uses the Android SDK in `%LOCALAPPDATA%\Android\Sdk` (`android/local.properties`), Java 17 and Gradle 9.3 (wrapper). Android Studio can also open the `android` folder directly.
+
+**Updating the app's content** (after changing `frog-template`: a new mood, new music, a rig change), from Git Bash:
+
+```bash
+sh build-assets.sh
+```
+
+It copies the engine, re-renders every mood's music, the writing beds, the thumbnails, the logo and the icons. `sh build-assets.sh web` only copies the engine (fast). A new mood also needs its id in `Moods.kt` and its name in the three `strings.xml` (`mood_<id in lowercase>`).
+
+**Testing the video pipeline on the PC** (the same web code in Chrome, no phone needed):
+
+```bash
+node tools/test_web.mjs tools/test_fr.json tools/test_out
+```
+
+## Publishing on Google Play
+
+- Make a release key once (keep it safe; every update must be signed with it), add a `signingConfigs` block to `android/app/build.gradle.kts`, then `.\gradlew.bat bundleRelease` for the `.aab` Play wants.
+- Store graphics are ready in `branding/`: `playstore_icon_512.png` and `feature_graphic_1024x500.png` (all drawn by this project's own engine). Phone screenshots: take them on a phone.
+- The app collects nothing and needs no account; the Play "data safety" form can say so. It declares the INTERNET permission only because Android's WebView needs it to load the app's own (local) pages.
+
+## Folder
+
+| Path | What |
+|---|---|
+| `android/` | the Android project (Kotlin): `MainActivity` (the form), `RenderActivity` (the WebView, the voice, the progress), `AssetClient` (serves the engine from inside the app), `VoiceMaker` (phone text-to-speech), `Mp4Audio` (AAC + final MP4), `ResultActivity` (preview, share, save) |
+| `android/app/src/main/assets/web/` | the engine and the pre-made audio (generated by `build-assets.sh`; `app.js` and `index.html` come from `web/`) |
+| `web/` | the app's own page and driver (`app.js`: layout, frame encoding, audio mix) |
+| `branding/` | logo, Play Store icon, feature graphic |
+| `tools/` | asset and icon scripts, the desktop test |
+
+Credits and licences: `CREDITS.md`.

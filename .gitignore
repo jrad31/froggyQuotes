@@ -1,0 +1,46 @@
+# This folder also holds one-off film episodes and reference images that are NOT part of the project
+# (some are copyrighted references and must never be published). Track only what is listed here.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/CLAUDE.md
+!/docs/
+!/.claude/
+/.claude/*
+!/.claude/skills/
+!/frog-template/
+!/froggyquotes/
+
+# ---- frog-template: rendered output ----
+/frog-template/videos/
+/frog-template/previews/*
+!/frog-template/previews/sheet.jpg
+/frog-template/engine/video.json
+/frog-template/engine/events.json
+/frog-template/engine/voice/
+/frog-template/engine/out/
+/frog-template/engine/stills/
+
+# ---- froggyquotes: build output, caches, local paths ----
+/froggyquotes/*.apk
+/froggyquotes/tools/work/
+/froggyquotes/tools/node_modules/
+/froggyquotes/tools/test_out/
+/froggyquotes/tools/test_voice/
+/froggyquotes/tools/*.log
+/froggyquotes/android/.gradle/
+/froggyquotes/android/build/
+/froggyquotes/android/app/build/
+/froggyquotes/android/local.properties
+/froggyquotes/android/.idea/
+/froggyquotes/android/.kotlin/
+*.iml
+*.keystore
+*.jks
+
+# ---- everywhere ----
+.DS_Store
+Thumbs.db
+__pycache__/

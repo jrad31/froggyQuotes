@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">اقتباساتك، مكتوبة بالحبر</string>
+    <string name="label_lang">لغة الاقتباس</string>
+    <string name="label_text">اقتباسك</string>
+    <string name="hint_text">كل سطر تكتبه يصبح سطرًا في الفيديو</string>
+    <string name="label_author">القائل (اختياري)</string>
+    <string name="label_mood">مزاج الضفدع</string>
+    <string name="label_voice">اقرأه بصوت عالٍ</string>
+    <string name="voice_hint">يستعمل أصوات هاتفك؛ تبدأ الموسيقى بعد النص</string>
+    <string name="btn_create">اصنع الفيديو</string>
+    <string name="err_empty">اكتب اقتباسًا أولًا</string>
+
+    <string name="render_title">يُرسم الفيديو الآن…</string>
+    <string name="render_keep_open">أبقِ التطبيق مفتوحًا: يستغرق ذلك دقيقة أو دقيقتين.</string>
+    <string name="status_layout">تنسيق النص…</string>
+    <string name="status_voice">تسجيل الصوت…</string>
+    <string name="status_audio">مزج الموسيقى…</string>
+    <string name="status_video">الرسم صورةً صورة…</string>
+    <string name="status_saving">حفظ الفيديو…</string>
+    <string name="voice_missing">لا يوجد في هذا الهاتف صوت مثبّت لهذه اللغة. سيُصنع الفيديو بالموسيقى.</string>
+    <string name="err_render">تعذّر صنع الفيديو.</string>
+    <string name="ok">حسنًا</string>
+
+    <string name="result_title">الفيديو جاهز</string>
+    <string name="share_to">شارك على</string>
+    <string name="btn_more">المزيد…</string>
+    <string name="btn_save">احفظ في المعرض</string>
+    <string name="btn_again">اصنع فيديو آخر</string>
+    <string name="saved_ok">حُفظ في Movies/FroggyQuotes</string>
+    <string name="not_installed">تطبيق %1$s غير مثبّت على هذا الهاتف</string>
+    <string name="share_chooser">شارك الفيديو</string>
+
+    <string name="mood_happy">سعيد</string>
+    <string name="mood_peaceful">هادئ</string>
+    <string name="mood_lonely">وحيد</string>
+    <string name="mood_sad">حزين</string>
+    <string name="mood_celebrating">يحتفل</string>
+    <string name="mood_thinking">يفكّر</string>
+    <string name="mood_surprised">متفاجئ</string>
+    <string name="mood_sleepy">نعسان</string>
+    <string name="mood_lovely">عاشق</string>
+    <string name="mood_friends">مع صديقه</string>
+    <string name="mood_facepalm">يده على وجهه</string>
+    <string name="mood_shocked">مصدوم</string>
+    <string name="mood_headwall">رأسه في الحائط</string>
+    <string name="mood_laugh">يضحك</string>
+    <string name="mood_laughvs">يضحك عليه</string>
+    <string name="mood_wink">غمزة</string>
+    <string name="mood_smoke">الغليون</string>
+    <string name="mood_dance">يرقص</string>
+</resources>
